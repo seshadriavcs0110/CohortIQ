@@ -1,0 +1,3 @@
+2026-06-27 12:31:50,935 - INFO - admissions validated successfully | Rows=885, Duplicates=0, MissingValues=4608, Status=WARNING
+2026-06-27 12:31:50,949 - INFO - academics validated successfully | Rows=885, Duplicates=0, MissingValues=14, Status=WARNING
+2026-06-27 12:31:50,965 - INFO - placements validated successfully | Rows=885, Duplicates=0, MissingValues=3620, Status=WARNING
