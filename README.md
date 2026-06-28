@@ -161,11 +161,11 @@ AI-powered institutional assistant capable of answering questions such as:
 # Project Architecture
 
 ```
-              
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e1be8163-02be-45ce-b678-cdec4e1b6156" />
 
----
+<img width="1536" height="1024" alt="CohortIQ" src="https://github.com/user-attachments/assets/ac098b0b-310a-48c8-a315-9cbd07ce2cd1" />
 
+
+```
 # Project Structure
 
 ```
