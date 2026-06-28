@@ -162,8 +162,7 @@ AI-powered institutional assistant capable of answering questions such as:
 
 ```
               
-<img width="1536" height="1024" alt="ChatGPT Image Jun 28, 2026, 12_00_55 PM" src="https://github.com/user-attachments/assets/1544eafa-a3bc-4429-835c-b65eb870a105" />
-
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e1be8163-02be-45ce-b678-cdec4e1b6156" />
 
 ---
 
