@@ -161,48 +161,9 @@ AI-powered institutional assistant capable of answering questions such as:
 # Project Architecture
 
 ```
-                Excel Files
+              
+<img width="1536" height="1024" alt="ChatGPT Image Jun 28, 2026, 12_00_55 PM" src="https://github.com/user-attachments/assets/1544eafa-a3bc-4429-835c-b65eb870a105" />
 
-                      │
-
-                      ▼
-
-              ETL Pipeline
-
-                      │
-
-                      ▼
-
-          Data Validation & Cleansing
-
-                      │
-
-                      ▼
-
-            DuckDB Data Warehouse
-
-                      │
-
-                      ▼
-
-          Student Lifecycle Data Mart
-
-                      │
-
-                      ▼
-
-                SQL Views
-
-                      │
-
-      ┌───────────────┼────────────────┐
-
-      ▼               ▼                ▼
-
- Executive      Analytics        AI Assistant
-
- Dashboard      Dashboards       Ask CohortIQ
-```
 
 ---
 
