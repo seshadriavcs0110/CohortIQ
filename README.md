@@ -162,7 +162,7 @@ AI-powered institutional assistant capable of answering questions such as:
 
 ```
 
-<img width="1536" height="1024" alt="CohortIQ" src="https://github.com/user-attachments/assets/ac098b0b-310a-48c8-a315-9cbd07ce2cd1" />
+https://github.com/seshadriavcs0110/CohortIQ/blob/master/assets/CohortIQ.png
 
 
 ```
