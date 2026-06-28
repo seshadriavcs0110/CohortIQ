@@ -11,7 +11,7 @@ from dashboard.admissions import show as admissions
 from dashboard.academics import show as academics
 from dashboard.placements import show as placements
 from dashboard.cross_funnel import show as cross_funnel
-
+from dashboard.ask_cohortiq import show as ask_ai
 
 st.set_page_config(
     page_title="CohortIQ",
@@ -31,7 +31,8 @@ page = st.sidebar.radio(
         "🎓 Admissions",
         "📚 Academics",
         "💼 Placements",
-        "🔄 Cross Funnel"
+        "🔄 Cross Funnel",
+        "🤖 Ask CohortIQ"
     )
 )
 
@@ -54,3 +55,6 @@ elif page == "💼 Placements":
 
 elif page == "🔄 Cross Funnel":
     cross_funnel()
+    
+elif page == "🤖 Ask CohortIQ":
+    ask_ai()

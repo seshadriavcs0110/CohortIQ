@@ -1,5 +1,7 @@
-import streamlit as st
+from ai.llm import CohortLLM
 
-st.title("Hello CohortIQ")
+llm = CohortLLM()
 
-st.write("Streamlit is working!")
+response = llm.ask("Introduce yourself in two sentences.")
+
+print(response)

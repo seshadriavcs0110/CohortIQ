@@ -47,4 +47,4 @@ LEFT JOIN placements p
 ON a.student_id = p.student_id
 
 LEFT JOIN BranchIntake b
-on a.branch=b.branch;
+on a.branch=b.branch and a.admission_year=b.admission_year;

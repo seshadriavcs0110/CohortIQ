@@ -113,3 +113,25 @@
 2026-06-28 00:51:37,163 - INFO - placements validated successfully | Rows=885, Duplicates=0, MissingValues=2965, Status=WARNING
 2026-06-28 00:51:37,174 - INFO - BranchIntake validated successfully | Rows=27, Duplicates=0, MissingValues=0, Status=PASS
 2026-06-28 00:51:37,184 - INFO - Companies validated successfully | Rows=54, Duplicates=0, MissingValues=0, Status=PASS
+2026-06-28 09:49:35,747 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 10:03:53,776 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 10:26:09,551 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 10:31:24,439 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 10:40:42,052 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 10:59:37,156 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:05:26,686 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:10:04,270 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:13:06,142 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:29:09,632 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:31:09,388 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:34:13,386 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:41:27,318 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 11:56:46,277 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 12:12:08,108 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 12:36:10,698 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 12:50:00,559 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-28 13:59:36,819 - INFO - admissions validated successfully | Rows=885, Duplicates=0, MissingValues=2187, Status=WARNING
+2026-06-28 13:59:36,844 - INFO - academics validated successfully | Rows=885, Duplicates=0, MissingValues=14, Status=WARNING
+2026-06-28 13:59:36,868 - INFO - placements validated successfully | Rows=885, Duplicates=0, MissingValues=2965, Status=WARNING
+2026-06-28 13:59:36,880 - INFO - BranchIntake validated successfully | Rows=27, Duplicates=0, MissingValues=0, Status=PASS
+2026-06-28 13:59:36,896 - INFO - Companies validated successfully | Rows=54, Duplicates=0, MissingValues=0, Status=PASS

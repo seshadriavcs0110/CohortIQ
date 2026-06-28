@@ -187,32 +187,48 @@ def show():
 
     st.subheader("🎯 Academic Insights")
 
+    insights = False
+
     for _, row in branch.iterrows():
 
-        if row.avg_cgpa >= 8.5:
-
+        # CGPA
+    
+        if row.avg_cgpa >= 8.0:
+    
+            insights = True
+    
             st.success(
                 f"✅ {row.branch}: Excellent academic performance "
                 f"(Average CGPA: {row.avg_cgpa:.2f})"
             )
-
-        elif row.avg_cgpa < 7:
-
+    
+        elif row.avg_cgpa >= 7.0:
+    
+            insights = True
+    
+            st.info(
+                f"📘 {row.branch}: Good academic performance "
+                f"(Average CGPA: {row.avg_cgpa:.2f})"
+            )
+    
+        else:
+    
+            insights = True
+    
             st.error(
                 f"🔴 {row.branch}: Academic intervention recommended "
                 f"(Average CGPA: {row.avg_cgpa:.2f})"
             )
-
-        if row.avg_attendance < 75:
-
+    
+        # Attendance
+    
+        if row.avg_attendance < 80:
+    
+            insights = True
+    
             st.warning(
-                f"⚠ {row.branch}: Attendance below target "
+                f"⚠ {row.branch}: Attendance below expected level "
                 f"({row.avg_attendance:.1f}%)"
             )
 
-        if row.avg_backlogs > 2:
-
-            st.error(
-                f"📚 {row.branch}: High average backlogs "
-                f"({row.avg_backlogs:.2f})"
-            )
+    #
